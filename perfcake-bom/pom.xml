@@ -96,7 +96,7 @@
       <version.arquillian-container>2.0.0.Final</version.arquillian-container>
       <version.wildfly>10.1.0.Final</version.wildfly>
       <version.javassist>3.20.0-GA</version.javassist>
-      <version.amq>5.14.0</version.amq>
+      <version.amq>5.19.2</version.amq>
       <version.arquillian-jacoco>1.0.0.Alpha8</version.arquillian-jacoco>
       <version.mockito>1.10.19</version.mockito>
       <version.netty>4.1.4.Final</version.netty>
